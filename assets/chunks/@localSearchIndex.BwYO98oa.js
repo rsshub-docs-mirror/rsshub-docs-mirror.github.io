@@ -1,0 +1,1 @@
+import{t as e}from"./framework.CFonQ9VZ.js";var t={root:()=>e(()=>import(`./@localSearchIndexroot.DYhkRg3U.js`),[]),zh:()=>e(()=>import(`./@localSearchIndexzh.Dq2CZTTO.js`),[])};export{t as default};
