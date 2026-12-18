@@ -1,0 +1,1 @@
+import{t as e}from"./framework.B-YwnGA6.js";var t={root:()=>e(()=>import(`./@localSearchIndexroot.JWOcB0gR.js`),[]),zh:()=>e(()=>import(`./@localSearchIndexzh.BjHBFV2B.js`),[])};export{t as default};
