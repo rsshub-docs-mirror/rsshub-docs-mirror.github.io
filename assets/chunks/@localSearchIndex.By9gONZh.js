@@ -1,0 +1,1 @@
+import{t as e}from"./framework.Dlolebt8.js";var t={root:()=>e(()=>import(`./@localSearchIndexroot.BYH5tXOe.js`),[]),zh:()=>e(()=>import(`./@localSearchIndexzh.CtsoKPSc.js`),[])};export{t as default};
